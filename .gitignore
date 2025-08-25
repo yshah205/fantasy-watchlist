@@ -1,0 +1,15 @@
+# --- Frontend (Vite/Node)
+frontend/node_modules/
+frontend/dist/
+
+# --- Backend (Java/Maven/IDE)
+backend/target/
+backend/.idea/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# --- OS / general
+.DS_Store
+*.log
