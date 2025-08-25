@@ -1,4 +1,4 @@
-# Fantasy Watchlist (Monorepo)
+# Fantasy Watchlist
 
 - `backend/` — Spring Boot (Java, MySQL)
 - `frontend/` — Vite + React
